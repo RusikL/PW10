@@ -77,7 +77,7 @@ int count_symbols(void)
 				printf("\\r");
 			else
 				putchar(i);
-			prinf("\t%lu\n", count[i]);
+			printf("\t%lu\n", count[i]);
 		}
 	}
 	return 0;
@@ -138,7 +138,7 @@ static char* read_word(int *c, int mode)
 			word = new_word;
 			capacity *= 2;
 		}
-		word[n] = (char)*c
+		word[n] = (char)*c;
 			n++;
 		word[n] = '\0';
 		*c = getchar();
